@@ -1,0 +1,39 @@
+
+
+{
+  "schema": "pocket-classroom/v1",
+  "id": "sample-1",
+  "meta": {
+    "title": "Sample: Cellular Respiration",
+    "subject": "Biology",
+    "level": "Beginner",
+    "description": "Short overview"
+  },
+  "notes": [
+    "Glycolysis occurs in cytosol.",
+    "Krebs cycle in mitochondria."
+  ],
+  "flashcards": [
+    {
+      "front": "Glycolysis location",
+      "back": "Cytosol"
+    },
+    {
+      "front": "Products of glycolysis",
+      "back": "Pyruvate, ATP, NADH"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where does glycolysis happen?",
+      "choices": [
+        "Nucleus",
+        "Mitochondria",
+        "Cytosol",
+        "Ribosome"
+      ],
+      "correct": 2
+    }
+  ],
+  "updatedAt": "2025-10-21T00:00:00.000Z"
+}
